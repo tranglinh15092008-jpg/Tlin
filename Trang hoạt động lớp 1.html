@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hoạt động lớp 12A1</title>
+
+    <!-- Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --primary: #3f51b5;
+            --secondary: #ff4081;
+            --dark: #2c3e50;
+            --light: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Roboto', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #f4f6fb, #e0e7ff);
+            color: var(--dark);
+            line-height: 1.7;
+        }
+
+        /* ===== MENU ===== */
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: linear-gradient(135deg, #3f51b5, #5c6bc0);
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+        }
+
+        .logo {
+            font-family: 'Poppins', sans-serif;
+            font-size: 26px;
+            color: white;
+            letter-spacing: 2px;
+        }
+
+        nav a {
+            margin-left: 25px;
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            position: relative;
+        }
+
+        nav a::after {
+            content: "";
+            position: absolute;
+            width: 0;
+            height: 3px;
+            background: #ff4081;
+            left: 0;
+            bottom: -6px;
+            transition: 0.3s;
+        }
+
+        nav a:hover::after {
+            width: 100%;
+        }
+
+        /* ===== TITLE ===== */
+        h1 {
+            text-align: center;
+            margin: 45px 0 35px;
+            font-size: 3em;
+            font-family: 'Poppins', sans-serif;
+            color: var(--primary);
+        }
+
+        /* ===== BOX ===== */
+        .box {
+            background: white;
+            padding: 30px;
+            margin: 30px auto;
+            max-width: 900px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+            transition: 0.3s;
+        }
+
+        .box:hover {
+            transform: translateY(-6px);
+        }
+
+        .box h2 {
+            color: var(--secondary);
+            text-align: center;
+            margin-bottom: 15px;
+        }
+
+        .box p {
+            margin-bottom: 15px;
+            font-size: 16px;
+        }
+
+        .box img,
+        .box video {
+            width: 100%;
+            border-radius: 12px;
+            margin-top: 15px;
+        }
+
+        /* ===== BUTTON ===== */
+        .navigation {
+            text-align: center;
+            margin: 50px 0;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            margin: 0 15px;
+            border-radius: 30px;
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn-blue {
+            background: linear-gradient(45deg, #3f51b5, #64b5f6);
+        }
+
+        .btn-pink {
+            background: linear-gradient(45deg, #ff4081, #ff8a80);
+        }
+
+        .btn:hover {
+            transform: scale(1.08);
+        }
+
+        /* ===== FOOTER ===== */
+        footer {
+            background: linear-gradient(135deg, #2c3e50, #3f51b5);
+            color: white;
+            padding: 60px 20px 40px;
+            margin-top: 70px;
+        }
+
+        footer h2 {
+            color: #ff80ab;
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        footer p {
+            text-align: center;
+            margin: 10px 0;
+        }
+
+        footer a {
+            color: #ffd1e8;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            color: white;
+            text-decoration: underline;
+        }
+
+        .copyright {
+            text-align: center;
+            margin-top: 25px;
+            font-size: 14px;
+            opacity: 0.85;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- MENU -->
+    <header>
+        <div class="logo">12A1</div>
+        <nav>
+            <a href="index.html">Giới thiệu lớp</a>
+            <a href="Trang thành viên lớp 1.html">Thành viên</a>
+            <a href="#">Hoạt động</a>
+            <a href="#lienhe">Liên hệ</a>
+        </nav>
+    </header>
+
+    <!-- CONTENT -->
+    <h1>HOẠT ĐỘNG LỚP 12A1</h1>
+
+    <div class="box">
+        <h2>HOẠT ĐỘNG 20/10 – NGÀY PHỤ NỮ VIỆT NAM</h2>
+        <p>
+            Các bạn nam lớp 12A1 đã chuẩn bị những món quà nhỏ nhưng đầy ý nghĩa
+            dành tặng cô giáo và các bạn nữ, thể hiện sự quan tâm và tinh thần gắn kết.
+        </p>
+        <img src="20 tháng 10 hình1.jpg">
+        <img src="20 tháng 10 hình 2.jpg">
+        <img src="20 tháng 10 hình 3.jpg">
+    </div>
+
+    <div class="box">
+        <h2>HOẠT ĐỘNG 20/11 – TRI ÂN THẦY CÔ</h2>
+        <p>
+            Nhân ngày Nhà giáo Việt Nam, tập thể lớp 12A1 cùng nhau chuẩn bị
+            những món quà tri ân đầy yêu thương gửi tới thầy cô.
+        </p>
+        <img src="20 tháng 11.jpg">
+        <video src="20 tháng 11.mp4" controls></video>
+    </div>
+
+    <div class="box">
+        <h2>HOẠT ĐỘNG HKPĐ – VÒNG TRƯỜNG</h2>
+        <p>
+            Tham gia Hội khỏe Phù Đổng, học sinh lớp 12A1 đã thi đấu hết mình
+            với tinh thần đoàn kết và quyết tâm cao.
+        </p>
+        <img src="HKPĐ 1.jpg">
+        <img src="HKPĐ 2.jpg">
+        <img src="HKPĐ.jpg">
+    </div>
+
+    <div class="navigation">
+        <a href="Trang thành viên lớp học 1.html" class="btn btn-blue">Trang thành viên</a>
+        <a href="index.html" class="btn btn-pink">Trang giới thiệu</a>
+    </div>
+
+    <!-- FOOTER -->
+    <footer id="lienhe">
+        <h2>📌 Thông tin liên hệ</h2>
+
+        <p><strong>📧 Email:</strong>
+            <a href="mailto:tranglinh15092008@gmail.com">
+                tranglinh15092008@gmail.com
+            </a>
+        </p>
+
+        <p><strong>📘 Facebook:</strong>
+            <a href="https://www.facebook.com/share/1CmB1QgNnP/?mibextid=wwXIfr" target="_blank">
+                Pé Linh
+            </a>
+        </p>
+
+        <p><strong>📸 Tik Tok:</strong>
+            <a href="https://www.tiktok.com/@user4k5jo5j89q?_r=1&_t=ZS-92Fv4Y6YJPh" target="_blank">
+                @pelinh_12a1
+            </a>
+        </p>
+
+        <p class="copyright">
+            © 2025 Lớp 12A1 | Đoàn Kết - Tự Tin - Tỏa Sáng 💙
+        </p>
+    </footer>
+
+</body>
+</html>
